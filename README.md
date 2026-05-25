@@ -1,0 +1,1 @@
+# North-Macedonia-LULC-2024-GIS-Data
